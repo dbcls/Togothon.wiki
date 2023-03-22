@@ -8,7 +8,7 @@
 
 場所未定のままの場合は、基本的に DBCLS 柏の葉キャンパス駅前での開催となります。
 
-* 2023/3/23-24 [[Togothon126]] @ DBCLS (柏)
+* 2023-03-23〜24 [[Togothon126]] @ DBCLS (柏)
 
 ## オンラインツール
 
@@ -24,11 +24,11 @@
 
 ### Togothon
 
-* 2023/2/21-22 [Togothon125](https://wiki.lifesciencedb.jp/mw/Togothon125) @ DBCLS (柏)
-* 2023/1/19-20 [Togothon124](https://wiki.lifesciencedb.jp/mw/Togothon124) @ DBCLS (柏)
-* 2022/12/22-23 [Togothon123](https://wiki.lifesciencedb.jp/mw/Togothon123) @ DBCLS (柏)
-* 2022/11/24-25 [Togothon122](https://wiki.lifesciencedb.jp/mw/Togothon122) @ DBCLS (柏)
-* 2022/10/20-21 [Togothon121](https://wiki.lifesciencedb.jp/mw/Togothon121) @ DBCLS (柏)
+* 2023-02-21〜22 [Togothon125](https://wiki.lifesciencedb.jp/mw/Togothon125) @ DBCLS (柏)
+* 2023-01-19〜20 [Togothon124](https://wiki.lifesciencedb.jp/mw/Togothon124) @ DBCLS (柏)
+* 2022-12-22〜23 [Togothon123](https://wiki.lifesciencedb.jp/mw/Togothon123) @ DBCLS (柏)
+* 2022-11-24〜25 [Togothon122](https://wiki.lifesciencedb.jp/mw/Togothon122) @ DBCLS (柏)
+* 2022-10-20〜21 [Togothon121](https://wiki.lifesciencedb.jp/mw/Togothon121) @ DBCLS (柏)
 
 ### SPARQLthon
 
