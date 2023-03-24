@@ -2,7 +2,7 @@
 
 ## 開催概要
 
-* 開催期間： 2023年4月x日（x）〜x日（x）
+* 開催期間： 2023年4月20日（木）〜21日（金）
 * 開催場所： DBCLS柏の葉 & オンライン（ハイブリッド開催）
 * 開催連絡： [Togothon Slack](https://togothon.slack.com/)の `#announcements` チャンネルを参照ください
 
