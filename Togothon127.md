@@ -25,3 +25,4 @@
 * 片山俊明 (DBCLS)
 * 川島秀一 (DBCLS)
 * 守屋勇樹 (DBCLS)
+* 池田秀也 (DBCLS)
