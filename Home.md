@@ -11,7 +11,7 @@
 
 場所未定のままの場合は、基本的に DBCLS 柏の葉キャンパス駅前での開催となります。
 
-* 2023-03-23〜24 [[Togothon126]] @ DBCLS (柏)
+* 2023-04-20〜21 [[Togothon127]] @ DBCLS (柏(暫定))
 
 ## オンラインツール
 
@@ -60,6 +60,7 @@
 
 ### Togothon
 
+* 2023-03-23〜24 [[Togothon126]] @ DBCLS (柏)
 * 2023-02-21〜22 [Togothon125](https://wiki.lifesciencedb.jp/mw/Togothon125) @ DBCLS (柏)
 * 2023-01-19〜20 [Togothon124](https://wiki.lifesciencedb.jp/mw/Togothon124) @ DBCLS (柏)
 * 2022-12-22〜23 [Togothon123](https://wiki.lifesciencedb.jp/mw/Togothon123) @ DBCLS (柏)
