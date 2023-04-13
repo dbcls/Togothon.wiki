@@ -35,3 +35,4 @@
 * 高月照江（DBCLS）
 * 小野浩雅（DBCLS）
 * 千葉啓和（DBCLS）
+* 山本泰智（DBCLS）
