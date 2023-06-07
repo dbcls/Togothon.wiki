@@ -11,7 +11,7 @@
 
 場所未定のままの場合は、基本的に DBCLS 柏の葉キャンパス駅前での開催となります。
 
-* 2023-06-15〜16 [[Togothon129]] @ [京都大学 東京オフィス](https://www.kyoto-u.ac.jp/ja/about/facilities/campus/tokyo-office/access) 大会議室AB
+* 2023-06-15〜16 [[Togothon129]] @ [京都大学 東京オフィス](https://www.kyoto-u.ac.jp/ja/about/facilities/campus/tokyo-office/) 大会議室AB
   * 2023-06-25〜07-01 BH23
 * 2023-07-13〜14 [[Togothon130]]
   * 2023-07-23〜27 ISMB2023
