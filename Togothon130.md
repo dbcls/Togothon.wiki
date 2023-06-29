@@ -3,7 +3,11 @@
 ## 開催概要
 
 * 開催期間： 2023年7月13日（木）〜14日（金）
-* 開催場所： オンサイト未定 & オンライン (ハイブリッド開催）
+* 開催場所： [京都大学 東京オフィス](https://www.kyoto-u.ac.jp/ja/about/facilities/campus/tokyo-office) 大会議室AB & オンライン (ハイブリッド開催）
+  *  [千代田区丸の内1-5-1 新丸の内ビルディング 10階](https://www.kyoto-u.ac.jp/ja/about/facilities/campus/tokyo-office/access) 
+  * オフィス専用入口(B1F, 1F)から受付なしでそのまま１０階会議室までお越しください。会場内で付けていただくストラップをお渡しします
+  * 大会議室A/B以外の会議室はご利用になれません（有料です）
+  * ラウンジもつかえません
 * 開催連絡： [Togothon Slack](https://togothon.slack.com/)の `#announcements` チャンネルを参照ください
 
 ## 参加手順
