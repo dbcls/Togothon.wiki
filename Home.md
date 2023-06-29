@@ -13,7 +13,7 @@
 
 * 2023-06-15〜16 [[Togothon129]] @ [京都大学 東京オフィス](https://www.kyoto-u.ac.jp/ja/about/facilities/campus/tokyo-office/) 大会議室AB
   * 2023-06-25〜07-01 BH23
-* 2023-07-13〜14 [[Togothon130]]
+* 2023-07-13〜14 [[Togothon130]] @ [京都大学 東京オフィス](https://www.kyoto-u.ac.jp/ja/about/facilities/campus/tokyo-office/) 大会議室AB
   * 2023-07-23〜27 ISMB2023
 * 2023-08-17〜18 [[Togothon131]]
 * 2023-09-14〜15 [[Togothon132]]
