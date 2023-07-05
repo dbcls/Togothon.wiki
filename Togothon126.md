@@ -20,6 +20,10 @@
 
 招待リンクの有効期限が切れている等なにか不具合がありましたらお手数ですが [Togothon Slack](https://togothon.slack.com/) や togothon@biohackathon.org にご連絡ください。
 
+## 次回予定
+
+* これまでとこれからのTogothonについては[Home](https://github.com/dbcls/Togothon/wiki)をご参照ください
+
 ## 参加者
 
 * 片山俊明 (DBCLS)
