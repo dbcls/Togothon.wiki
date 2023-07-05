@@ -56,3 +56,7 @@
 * 鎌田真由美（京都大学）
 * 五斗進（DBCLS）１日目午後から
 * 内藤雄樹 (医科歯科) 1日目午後のみ
+
+## 次回予定
+
+* これまでとこれからのTogothonについては[Home](https://github.com/dbcls/Togothon/wiki)をご参照ください
