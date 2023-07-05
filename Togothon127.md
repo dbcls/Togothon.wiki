@@ -56,3 +56,7 @@
 * 丹生智也 (遺伝研)
 * 中村郁郎（千葉大）
 * 土肥栄祐（NCNP） 4/21（金）のみ
+
+## 次回予定
+
+* これまでとこれからのTogothonについては[Home](https://github.com/dbcls/Togothon/wiki)をご参照ください
