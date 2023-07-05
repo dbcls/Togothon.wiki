@@ -51,3 +51,7 @@
 * 多湖真一郎(富士通)初日のみ
 * 山本謙太郎 (GAJ)(二日目のみ)
 * 末竹裕貴 (Sator) 初日のみ
+
+## 次回予定
+
+* これまでとこれからのTogothonについては[Home](https://github.com/dbcls/Togothon/wiki)をご参照ください
