@@ -35,3 +35,8 @@
 * 千葉啓和（DBCLS）
 * 八谷剛史（GAJ）　初日(2023-07-13）のみ参加予定
 * 石井学(GAJ)
+
+
+## 次回予定
+
+* これまでとこれからのTogothonについては[Home](https://github.com/dbcls/Togothon/wiki)をご参照ください
