@@ -43,8 +43,8 @@
 * 末竹裕貴 (Sator)
 * 山本謙太郎(GAJ)
 * 佐久間桂子 (DBCLS)
-* 藤尾悠華　　(創価大学)
-
+* 藤尾悠華　(創価大学)
+* 李宣明（創価大学）
 ## 次回予定
 
 * これまでとこれからのTogothonについては[Home](https://github.com/dbcls/Togothon/wiki)をご参照ください
