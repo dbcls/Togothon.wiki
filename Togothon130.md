@@ -49,6 +49,7 @@
 * 信定知江（理研）　13日のみ
 * 川嶋実苗 (DBCLS)　13日のみ
 * 小野田智 (YOHAK)　13日のみ
+* 荻島創一 (ToMMo) 14日
 ## 次回予定
 
 * これまでとこれからのTogothonについては[Home](https://github.com/dbcls/Togothon/wiki)をご参照ください
