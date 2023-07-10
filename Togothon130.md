@@ -54,6 +54,7 @@
 * 井手隆広 (NBDC) 13日午前のみ
 * 行事光 (PENQE) 13日のみ
 * 建石由佳（NBDC）
+* 鎌田真由美（京都大学）
 ## 次回予定
 
 * これまでとこれからのTogothonについては[Home](https://github.com/dbcls/Togothon/wiki)をご参照ください
