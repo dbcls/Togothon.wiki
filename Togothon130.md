@@ -55,6 +55,8 @@
 * 行事光 (PENQE) 13日のみ
 * 建石由佳（NBDC）
 * 鎌田真由美（京都大学）
+* 森宙史（遺伝研）
+* 藤澤貴智（遺伝研）
 ## 次回予定
 
 * これまでとこれからのTogothonについては[Home](https://github.com/dbcls/Togothon/wiki)をご参照ください
