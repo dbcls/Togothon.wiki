@@ -53,7 +53,7 @@
 * 鐘ケ江弘美 (NARO) 14日のみ
 * 井手隆広 (NBDC) 13日午前のみ
 * 行事光 (PENQE) 13日のみ
-
+* 建石由佳（NBDC）
 ## 次回予定
 
 * これまでとこれからのTogothonについては[Home](https://github.com/dbcls/Togothon/wiki)をご参照ください
