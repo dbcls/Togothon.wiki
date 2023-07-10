@@ -51,6 +51,8 @@
 * 小野田智 (YOHAK)　13日のみ
 * 荻島創一 (ToMMo) 
 * 鐘ケ江弘美 (NARO) 14日のみ
+* 井手隆広 (NBDC) 13日午前のみ
+
 ## 次回予定
 
 * これまでとこれからのTogothonについては[Home](https://github.com/dbcls/Togothon/wiki)をご参照ください
