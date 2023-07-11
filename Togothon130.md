@@ -57,6 +57,7 @@
 * 鎌田真由美（京都大学）
 * 森宙史（遺伝研）
 * 藤澤貴智（遺伝研）
+* 藤原豊史 (DBCLS) 13日のみ
 ## 次回予定
 
 * これまでとこれからのTogothonについては[Home](https://github.com/dbcls/Togothon/wiki)をご参照ください
