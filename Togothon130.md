@@ -59,6 +59,7 @@
 * 森宙史（遺伝研）
 * 藤澤貴智（遺伝研）
 * 藤原豊史 (DBCLS) 13日のみ
+* 大石直哉 (DOGRUN)
 ## 次回予定
 
 * これまでとこれからのTogothonについては[Home](https://github.com/dbcls/Togothon/wiki)をご参照ください
