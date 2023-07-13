@@ -60,6 +60,8 @@
 * 藤原豊史 (DBCLS) 13日のみ
 * 大石直哉 (DOGRUN)
 * 申在紋 (DBCLS) 13日のみ
+* 佐藤大輔 (KMNHS)
+
 ## 次回予定
 
 * これまでとこれからのTogothonについては[Home](https://github.com/dbcls/Togothon/wiki)をご参照ください
