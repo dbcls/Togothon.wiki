@@ -62,7 +62,7 @@
 * 申在紋 (DBCLS) 13日のみ
 * 佐藤大輔 (KMNHS)
 * 山本泰智 (DBCLS)
-* 浅野由衣 (Swallow)
+* 浅野由衣 (Swallow) 13日のみ
 
 ## 次回予定
 
