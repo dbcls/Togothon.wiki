@@ -1,0 +1,32 @@
+第131回Togothonを下記日程で開催したいと思います。参加予定の方は、このページ下部の「参加者」欄にご記名ください。
+
+## 開催概要
+
+* 開催期間： 2023年8月17日（木）〜18日（金）
+* 開催場所：未定 & オンライン (ハイブリッド開催）
+* 開催連絡： [Togothon Slack](https://togothon.slack.com/)の `#announcements` チャンネルを参照ください
+
+## 参加手順
+
+* この Wiki ページの下の方にある「参加者」の欄に名前を追記する
+* 1日目 10:00 ごろ開場しますので直接お越しください
+* 2日目 17:00 までにスライドに進捗を記載してラップアップを行います (Zoomでも中継予定)
+
+## 進捗報告
+
+* Togothon131スライドにテンプレートを用意しましたので適宜追加ください
+* [Togothon Zoom](https://us02web.zoom.us/j/84308075034?pwd=b0RhSEtBVE1vU1hzazBuZXZkRnhVUT09) 2023-03-22 更新、無期限
+* [Slackの招待リンク](https://join.slack.com/t/togothon/shared_invite/zt-1pkd0g1zr-YBPuArf8pLwNLhRvvcBl0A) 2023-03-22更新、無期限
+
+招待リンクの有効期限が切れている等なにか不具合がありましたらお手数ですが [Togothon Slack](https://togothon.slack.com/) や togothon@biohackathon.org にご連絡ください。
+
+## 参加者
+
+* 片山俊明 (DBCLS)
+* 川島秀一 (DBCLS)
+* 守屋勇樹 (DBCLS)
+
+
+## 次回予定
+
+* これまでとこれからのTogothonについては[Home](https://github.com/dbcls/Togothon/wiki)をご参照ください
