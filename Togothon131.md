@@ -29,7 +29,7 @@
 * 山本泰智 (DBCLS)
 * 池田秀也 (DBCLS)
 * 岡別府陽子 (OKBP)
-
+* 五斗進 (DBCLS)
 ## 次回予定
 
 * これまでとこれからのTogothonについては[Home](https://github.com/dbcls/Togothon/wiki)をご参照ください
