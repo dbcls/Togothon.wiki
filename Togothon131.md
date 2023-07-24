@@ -4,7 +4,7 @@
 
 * 開催期間： 2023年8月24日（木）〜25日（金） ← 会場都合により8/17〜18からリスケしました
 * 開催場所： 早稲田大学 & オンライン (ハイブリッド開催）
-  * [西早稲田キャンパス](https://www.waseda.jp/top/access/nishiwaseda-campus)　[５４号館２０４教室](https://waseda.app.box.com/s/imozzzfa39xemdfrvw7qf5pq0ax0wd3e) (新宿区大久保3-4-1)
+  * [西早稲田キャンパス](https://www.waseda.jp/top/access/nishiwaseda-campus)　[54号館204教室](https://waseda.app.box.com/s/imozzzfa39xemdfrvw7qf5pq0ax0wd3e) (新宿区大久保3-4-1)
 * 開催連絡： [Togothon Slack](https://togothon.slack.com/)の `#announcements` チャンネルを参照ください
 
 ## 参加手順
