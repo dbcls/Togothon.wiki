@@ -39,7 +39,7 @@
 * 森宙史(遺伝研)8/25のみ参加
 * 千葉啓和 (DBCLS)
 * 山本謙太郎（GAJ）8/24のみ
-
+* 鎌田真由美（京都大学）
 ## 次回予定
 
 * これまでとこれからのTogothonについては[Home](https://github.com/dbcls/Togothon/wiki)をご参照ください
