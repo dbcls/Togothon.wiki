@@ -40,6 +40,7 @@
 * 山本謙太郎（GAJ）8/24のみ
 * 鎌田真由美（京都大学）
 * 山田涼太 （fuku） 8/24のみ
+* 河野信 （北里大学） 8/24のみ
 ## 次回予定
 
 * これまでとこれからのTogothonについては[Home](https://github.com/dbcls/Togothon/wiki)をご参照ください
