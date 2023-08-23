@@ -62,7 +62,7 @@
 * 原薗陛正　（fuku）8/24のみ
 * 大石直哉 （DOGRUN）
 * 横井　翔 （NARO・NIAS）
-* 申在紋 （DBCLS）
+* 申在紋 （DBCLS）8/24のみ
 ## 次回予定
 
 * これまでとこれからのTogothonについては[Home](https://github.com/dbcls/Togothon/wiki)をご参照ください
