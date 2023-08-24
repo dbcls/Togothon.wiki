@@ -65,6 +65,7 @@
 * 申在紋 （DBCLS）8/24のみ
 * 内藤雄樹 （医科歯科）8/24のみ
 * 三橋信孝 (DBCLS)
+* 荻島創一 8/24のみ
 ## 次回予定
 
 * これまでとこれからのTogothonについては[Home](https://github.com/dbcls/Togothon/wiki)をご参照ください
