@@ -77,9 +77,9 @@
 
 ### Togothon
 
-* 2023-07-13〜14 [[Togothon130]] @ [京都大学 東京オフィス](https://www.kyoto-u.ac.jp/ja/about/facilities/campus/tokyo-office/) 大会議室AB
+* 2023-07-13〜14 [[Togothon130]] @ 京都大学 東京オフィス
   * 2023-06-25〜07-01 BH23
-* 2023-06-15〜16 [[Togothon129]] @ [京都大学 東京オフィス](https://www.kyoto-u.ac.jp/ja/about/facilities/campus/tokyo-office/) 大会議室AB
+* 2023-06-15〜16 [[Togothon129]] @ 京都大学 東京オフィス
 * 2023-05-25〜26 [[Togothon128]] @ DBCLS (柏)
 * 2023-04-20〜21 [[Togothon127]] @ DBCLS (柏) 
 * 2023-03-23〜24 [[Togothon126]] @ DBCLS (柏)
