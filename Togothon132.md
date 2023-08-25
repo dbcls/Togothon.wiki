@@ -26,3 +26,4 @@
 * 川島秀一 (DBCLS)
 * 守屋勇樹 (DBCLS)
 * 永野朗夫（PENQE）
+* 佐藤大輔 (KMNHS)
