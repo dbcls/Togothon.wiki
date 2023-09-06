@@ -3,7 +3,8 @@
 ## 開催概要
 
 * 開催期間： 2023年9月14日（木）〜15日（金）
-* 開催場所： 未定 & オンライン (ハイブリッド開催）
+* 開催場所： GLOBAL LIFESCIENCE HUB　カンファレンスルーム & オンライン (ハイブリッド開催）
+  * [東京都中央区日本橋室町三丁目2番1号　日本橋室町三井タワー7階](https://www.link-j.org/access/globalhub.html)　
 * 開催連絡： [Togothon Slack](https://togothon.slack.com/)の `#announcements` チャンネルを参照ください
 
 ## 参加手順
