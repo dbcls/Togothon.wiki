@@ -54,3 +54,4 @@
 * 三橋信孝 (DBCLS)
 * 永積輝 (早稲田大学) 10/19のみ
 * Gos Micklem (DBCLS/UCam)
+* 山本（GAJ） 10/19 のみ
