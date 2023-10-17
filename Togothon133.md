@@ -56,3 +56,4 @@
 * Gos Micklem (DBCLS/UCam)
 * 山本（GAJ） 10/19 のみ
 * 末竹裕貴（Sator）
+* 藤原豊史（DBCLS）10/19のみ
