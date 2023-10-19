@@ -19,7 +19,7 @@
 * 2023-2-22〜23 [[Togothon137]]←2月23日は祝日ですが、要調整？
 * 2023-3-21〜22 [[Togothon138]]
 
-※ 次回以降の開催予定更新時には[GitHub Pagesのソース](https://github.com/dbcls/Togothon/blob/main/src/markdown/schedule.md)も書き換えること
+※ 次回以降の開催予定更新時には[GitHub Pages](https://dbcls.github.io/Togothon/)の[ソース](https://github.com/dbcls/Togothon/blob/main/src/markdown/schedule.md)も書き換えること（SEO対策）
 
 ## オンラインツール
 
