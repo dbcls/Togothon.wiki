@@ -46,3 +46,4 @@
 * 小野浩雅　(DBCLS)
 * 大石直哉　(DOGRUN)
 * 山田涼太 (fuku株式会社)(21日のみ参加)
+* Zhao Yichong (東京大学)
