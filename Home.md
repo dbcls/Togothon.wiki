@@ -75,9 +75,9 @@
 ### Togothon
 
   * 2023-10-30〜11-03 EU BH23
-* 2023-10-19〜20 [[Togothon133]] @ GLOBAL LIFESCIENCE HUB　カンファレンスルーム （日本橋室町）
+* 2023-10-19〜20 [[Togothon133]] @ GLOBAL LIFESCIENCE HUB
   * 2023-09-25〜29 [BH23.9](https://github.com/dbcls/bh23.9/wiki)
-* 2023-09-14〜15 [[Togothon132]]
+* 2023-09-14〜15 [[Togothon132]] @ GLOBAL LIFESCIENCE HUB
 * 2023-08-24〜25 [[Togothon131]] @ 早稲田大学
 * 2023-07-13〜14 [[Togothon130]] @ 京都大学 東京オフィス
   * 2023-06-25〜07-01 BH23
