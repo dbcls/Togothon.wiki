@@ -56,3 +56,4 @@
 * 藤澤貴智（遺伝研）
 * 藤原豊史 (DBCLS)
 * 小野田智（YOHAK）（20日のみ参加）
+* Gos Micklem (DBCLS, Univ. Cambridge)
