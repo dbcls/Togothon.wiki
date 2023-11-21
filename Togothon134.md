@@ -57,3 +57,4 @@
 * 藤原豊史 (DBCLS)
 * 小野田智（YOHAK）（20日のみ参加）
 * Gos Micklem (DBCLS, Univ. Cambridge)
+* 八谷剛史 (GAJ)(21日のみ参加)
