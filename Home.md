@@ -11,10 +11,9 @@
 
 場所未定のままの場合は、基本的に DBCLS 柏の葉キャンパス駅前での開催となります。
 
-* 2023-11-20〜21 [[Togothon134]] @ DBCLS(柏)
 * 2023-12-21〜22 [[Togothon135]] @ GLOBAL LIFESCIENCE HUB　カンファレンスルーム (日本橋室町)
 * 2023-1-25〜26 [[Togothon136]]
-* 2023-2-22〜23 [[Togothon137]]←2月23日は祝日ですが、要調整？
+* 2023-2-19〜20 [[Togothon137]] @ 北里大学 白金キャンパス
 * 2023-3-21〜22 [[Togothon138]]
 
 ※ 次回以降の開催予定更新時には[GitHub Pages](https://dbcls.github.io/Togothon/)の[ソース](https://github.com/dbcls/Togothon/blob/main/src/markdown/schedule.md)も書き換えること（SEO対策）
@@ -74,6 +73,7 @@
 
 ### Togothon
 
+* 2023-11-20〜21 [[Togothon134]] @ DBCLS(柏)
   * 2023-10-30〜11-03 EU BH23
 * 2023-10-19〜20 [[Togothon133]] @ GLOBAL LIFESCIENCE HUB
   * 2023-09-25〜29 [BH23.9](https://github.com/dbcls/bh23.9/wiki)
