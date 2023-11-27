@@ -34,4 +34,4 @@
 * 小野浩雅 (DBCLS)
 * 坊農秀雅 (HU/DBCLS)
 * 五斗進 (DBCLS)
-
+* 永野朗夫（PENQE）
