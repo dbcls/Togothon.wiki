@@ -6,6 +6,8 @@
 * 開催場所： 北里研究所／北里大学プラチナタワー３階 & オンライン (ハイブリッド開催）
   * [東京都港区白金5-9-1](https://www.kitasato-u.ac.jp/jp/campus-guide/sirokane.html)　
 * 開催連絡： [Togothon Slack](https://togothon.slack.com/)の `#announcements` チャンネルを参照ください
+* 主催: DBCLS
+* 共催: 北里大学未来工学部（河野）
 
 ## 参加手順
 
@@ -24,5 +26,6 @@
 ## 参加者
 
 * 片山俊明 (DBCLS)
+* 河野信　（北里大学未来工学部）
 * 川島秀一 (DBCLS)
 * 守屋勇樹 (DBCLS)
