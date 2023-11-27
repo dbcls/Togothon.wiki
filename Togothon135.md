@@ -33,4 +33,5 @@
 * 池田秀也 (DBCLS)
 * 小野浩雅 (DBCLS)
 * 坊農秀雅 (HU/DBCLS)
+* 五斗進 (DBCLS)
 
