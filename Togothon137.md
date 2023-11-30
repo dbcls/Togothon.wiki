@@ -3,7 +3,7 @@
 ## 開催概要
 
 * 開催期間： 2024年2月19日（月）〜20日（火）
-* 開催場所： 北里研究所／北里大学プラチナタワー３階 & オンライン (ハイブリッド開催）
+* 開催場所： 北里研究所／北里大学プラチナタワー２階 3202中講義室 & オンライン (ハイブリッド開催）
   * [東京都港区白金5-9-1](https://www.kitasato-u.ac.jp/jp/campus-guide/sirokane.html)　
 * 開催連絡： [Togothon Slack](https://togothon.slack.com/)の `#announcements` チャンネルを参照ください
 * 主催: DBCLS
