@@ -65,3 +65,4 @@
 * 田中聡 (Trans-IT)
 * Evan Bolton (NCBI)
 * 浅野由衣（Swallow）
+* 横井　翔（NARO）（12/21午後-12/22）
