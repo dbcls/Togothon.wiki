@@ -38,3 +38,4 @@
 * 高月照江（DBCLS）
 * 池田秀也 (DBCLS)
 * 千葉啓和 (DBCLS)
+* 佐久間桂子 (DBCLS)
