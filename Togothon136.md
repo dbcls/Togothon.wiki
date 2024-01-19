@@ -35,6 +35,7 @@
 * 永野朗夫（PENQE）
 * 岡別府陽子 (OKBP)
 * 末竹裕貴（Sator）
+* 福井雅基（Sator）初日のみかも
 * 高月照江（DBCLS）
 * 池田秀也 (DBCLS)
 * 千葉啓和 (DBCLS)
