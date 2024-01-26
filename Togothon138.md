@@ -7,7 +7,6 @@
   * [東京都中央区日本橋室町三丁目2番1号　日本橋室町三井タワー7階](https://www.link-j.org/access/globalhub.html)　
 * 開催連絡： [Togothon Slack](https://togothon.slack.com/)の `#announcements` チャンネルを参照ください
 * 主催: DBCLS
-* 共催: 北里大学未来工学部（河野）
 
 ## 参加手順
 
