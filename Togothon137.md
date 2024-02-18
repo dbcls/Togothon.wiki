@@ -66,4 +66,5 @@
 * 永積輝 (早稲田大学)
 * 趙 奕冲 (東京大学)
 * 五斗進（DBCLS）
+* Gos Micklem (UCam/DBCLS)
 
