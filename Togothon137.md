@@ -68,4 +68,4 @@
 * 五斗進（DBCLS）
 * Gos Micklem (UCam/DBCLS)
 * 山本泰智（DBCLS）
-
+* 申在紋 (DBCLS)
