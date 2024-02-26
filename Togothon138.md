@@ -37,3 +37,4 @@
 * 末竹裕貴 (Sator, Inc.)
 * 永野朗夫（PENQE）
 * 行事光（PENQE） 21日のみ
+* 小野浩雅 (DBCLS)
