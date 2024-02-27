@@ -74,6 +74,7 @@
 
 ### Togothon
 
+* 2024-01-25〜26 [[Togothon136]] @ GLOBAL LIFESCIENCE HUB　カンファレンスルーム (日本橋室町)
 * 2023-12-21〜22 [[Togothon135]] @ GLOBAL LIFESCIENCE HUB　カンファレンスルーム (日本橋室町)
 * 2023-11-20〜21 [[Togothon134]] @ DBCLS(柏)
   * 2023-10-30〜11-03 EU BH23
