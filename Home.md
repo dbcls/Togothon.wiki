@@ -1,6 +1,6 @@
 # Togothon
 
-<img src="https://github.com/dbcls/Togothon/raw/main/assets/Togothon-logo.png" width=200 align="right" />
+<a href="https://dbcls.github.io/Togothon/"><img src="https://github.com/dbcls/Togothon/raw/main/assets/Togothon-logo.png" width=200 align="right" /></a>
 
 [ライフサイエンス統合データベースセンター](https://dbcls.rois.ac.jp/) (DBCLS) が2012年10月より毎月開催している技術交流開発会議で、もともと[SPARQLthon](https://wiki.lifesciencedb.jp/mw/SPARQLthon)として開催していたものを、2022年10月よりTogothonと改称し継続しています。
 参加者は、DBCLSで進めている知識グラフによるデータ統合やそのための技術開発に興味のある研究者、NBDCの[統合化推進プログラム](https://biosciencedbc.jp/funding/program/dicp/) （DICP)の関係者が多いですが、アカデミック・企業・デザイナーなどなど所属機関や立場を問わず、関心のある方は誰でもご参加頂ける会ですので、ぜひお気軽にお越しください。
