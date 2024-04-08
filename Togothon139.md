@@ -41,3 +41,4 @@
 * 山本泰智 (DBCLS)
 * 永野朗夫（PENQE）
 * 佐藤大輔 (KMNHS)
+* 末竹裕貴 (Sator)
