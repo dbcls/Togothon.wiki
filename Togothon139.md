@@ -50,3 +50,4 @@
 * 五斗進 (DBCLS)
 * 三橋信孝 (DBCLS)
 * 大石直哉 (DOGRUN)
+* 小野浩雅 (PtBio)
