@@ -70,3 +70,4 @@
 * 土肥栄祐(NCNP)18日の午後のみ
 * 石井学(GAJ)
 * 鐘ケ江弘美(NARO) 19日のみ
+* Gos Micklem (UCam/DBCLS)　19日のみ
