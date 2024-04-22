@@ -31,3 +31,4 @@
 * 川島秀一 (DBCLS)
 * 守屋勇樹 (DBCLS)
 * 佐藤大輔 (KMNHS)
+* 高月照江 (DBCLS)
