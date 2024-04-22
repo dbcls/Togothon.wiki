@@ -4,6 +4,7 @@
 
 * 開催期間： 2024年5月13日（月）〜14日（火）
 * 開催場所： 北里大学相模原キャンパス 未来工学部棟 & オンライン (ハイブリッド開催）　
+  * [構内図](https://www.kitasato-u.ac.jp/jp/campus-guide/sagamihara.html) (10番 FR 号館（未来工学部校舎）)
 * 開催連絡： [Togothon Slack](https://togothon.slack.com/)の `#announcements` チャンネルを参照ください
 * 主催: DBCLS
 
