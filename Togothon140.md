@@ -30,7 +30,7 @@
 * 片山俊明 (DBCLS)
 * 川島秀一 (DBCLS)
 * 守屋勇樹 (DBCLS)
-* 佐藤大輔 (KMNHS)
+* 佐藤大輔 (KMNHS) 13日のみ
 * 高月照江 (DBCLS)
 * 佐久間桂子 (DBCLS)
 * 岡別府陽子 (OKBP)
