@@ -9,6 +9,7 @@
   * [構内移動ルート](https://www.kitasato-u.ac.jp/jp/ccp/map/index.html) (隣の建物までのルート) ← マップでは「工事中」のとこ
 * 開催連絡： [Togothon Slack](https://togothon.slack.com/)の `#announcements` チャンネルを参照ください
 * 主催: DBCLS
+* 共催: 北里大学未来工学部（鎌田）
 
 ## 参加手順
 
