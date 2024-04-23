@@ -13,6 +13,7 @@
 
 * 2024-05-13〜14 [[Togothon140]] @ 北里大学相模原キャンパス 未来工学部棟
 * 2024-06-10〜11 Togothon141 @ GLOBAL LIFESCIENCE HUB　カンファレンスルーム (日本橋室町)
+* 2024-07-18〜19 Togothon141 @ 場所未定
 
 ※ 次回以降の開催予定更新時には[GitHub Pages](https://dbcls.github.io/Togothon/)の[ソース](https://github.com/dbcls/Togothon/blob/main/src/markdown/schedule.md)も書き換えること（SEO対策）
 
