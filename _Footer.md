@@ -1,1 +1,0 @@
-* Buyantogtokh Bujinlkham（農工大）13日のみ
