@@ -53,3 +53,4 @@
 * 八谷剛史(GAJ) 14日のみ
 * 市川夏子(NITE) 14日のみ
 * Buyantogtokh Bujinlkham（農工大）13日のみ
+* 山本泰智 (DBCLS)
