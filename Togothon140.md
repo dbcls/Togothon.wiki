@@ -55,3 +55,5 @@
 * Buyantogtokh Bujinlkham（農工大）13日のみ
 * 山本泰智 (DBCLS)
 * 仲里猛留（NITE）13日は未定。14日はAMのみ
+* 児玉悠一（DDBJ）13日のみ
+* 福田亜沙美（DDBJ）13日のみ
