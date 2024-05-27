@@ -34,3 +34,5 @@
 * 山田涼太 (fuku)
 * 永野朗夫（PENQE）
 * 佐久間桂子 (DBCLS)
+* 末竹裕貴 (Sator)
+* 福井雅基 (Sator)
