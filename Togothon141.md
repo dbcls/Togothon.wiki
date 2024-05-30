@@ -41,3 +41,4 @@
 * 三橋信孝 (DBCLS)
 * 高月照江 (DBCLS)
 * 小野浩雅（PtBio/広大）
+* 大石直哉(DOGRUN)
