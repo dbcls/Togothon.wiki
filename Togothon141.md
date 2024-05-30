@@ -42,3 +42,4 @@
 * 高月照江 (DBCLS)
 * 小野浩雅（PtBio/広大）
 * 大石直哉(DOGRUN)
+* 池田秀也 (DBCLS)
