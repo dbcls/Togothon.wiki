@@ -12,7 +12,7 @@
 場所未定のままの場合は、基本的に DBCLS 柏の葉キャンパス駅前での開催となります。
 
 * 2024-06-10〜11 [[Togothon141]] @ GLOBAL LIFESCIENCE HUB　カンファレンスルーム (日本橋室町)
-* 2024-07-18〜19 Togothon142 @ 京都大学東京オフィス (千代田区丸の内)
+* 2024-07-18〜19 [[Togothon142]] @ 京都大学東京オフィス (千代田区丸の内)
 * 2024-08-19〜20 Togothon143 @ 日本橋ライフサイエンスハブ (日本橋室町)
 
 ※ 次回以降の開催予定更新時には[GitHub Pages](https://dbcls.github.io/Togothon/)の[ソース](https://github.com/dbcls/Togothon/blob/main/src/markdown/schedule.md)も書き換えること（SEO対策）
