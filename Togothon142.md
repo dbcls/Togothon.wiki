@@ -41,3 +41,4 @@
 * 小野浩雅 (PtBio)
 * 石井淳浩 (PtBio)
 * 五斗進 (DBCLS)
+* 永野朗夫（PENQE）
