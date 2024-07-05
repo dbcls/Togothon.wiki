@@ -41,7 +41,8 @@
 * 小野浩雅 (PtBio)
 * 石井淳浩 (PtBio)
 * 五斗進 (DBCLS)
-* 永野朗夫（PENQE）
+* 永野朗夫 （PENQE）
+* 行事光 （PENQE） 1日目のみ
 * 山本謙太郎（GAJ）2日目のみ
 * 山本泰智 (DBCLS)
 * 細田正恵 (DBCLS)
