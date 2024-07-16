@@ -61,3 +61,4 @@
 * 藤原豊史 (DBCLS)
 * 永積輝　(早稲田)
 * 吉桑実弥　(東京大学) 2日目は17時まで
+* Gos Micklem (DBCLS/U.Cambridge) 初日は午後から
