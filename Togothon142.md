@@ -64,3 +64,4 @@
 * Gos Micklem (DBCLS/U.Cambridge) 初日は午後から
 * 仲里猛留 (NITE) 2日目のみ
 * 市川夏子 (NITE) 2日目のみ
+* 大石直哉(DOGRUN)
