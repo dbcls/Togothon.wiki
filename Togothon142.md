@@ -70,3 +70,4 @@
 * 小野田智（YOHAK）1日目のみ
 * 佐藤大輔 (KMNHS)
 * 申在紋 (DBCLS)
+* 浅野由衣 (Swallow)
