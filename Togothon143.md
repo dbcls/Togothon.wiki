@@ -4,7 +4,7 @@
 
 * 開催期間： 2024年8月19日（月）〜20日（火）
 * 開催場所： 日本橋ライフサイエンスハブ & オンライン (ハイブリッド開催）
-  * [COREDO室町3 8階](https://www.link-j.org/access/hub.html)
+  * [COREDO室町3, 8階](https://www.link-j.org/access/hub.html)
   * **注意**： これまで数回利用している GLOBAL LIFESCIENCE HUB ではありません
 * 開催連絡： [Togothon Slack](https://togothon.slack.com/)の `#announcements` チャンネルを参照ください
 * 主催: DBCLS
