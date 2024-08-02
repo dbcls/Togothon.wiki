@@ -44,3 +44,5 @@
 * 佐久間桂子 (DBCLS)
 * 池田秀也 (DBCLS)
 * 五斗進 (DBCLS)
+* 小野浩雅 (PtBio)
+* 石井敦浩 (PtBio)
