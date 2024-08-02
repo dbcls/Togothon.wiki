@@ -47,3 +47,4 @@
 * 小野浩雅 (PtBio)
 * 石井敦浩 (PtBio)
 * 永野朗夫（PENQE）
+* 山本泰智 (DBCLS)
