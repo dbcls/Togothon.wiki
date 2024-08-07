@@ -46,7 +46,7 @@
 * 五斗進 (DBCLS)
 * 小野浩雅 (PtBio)
 * 石井敦浩 (PtBio)
-* 永野朗夫（PENQE）
+* 永野朗夫（PENQE）初日のみ
 * 山本泰智 (DBCLS)
 * 千葉啓和 (DBCLS)
 * 福島敦史 (京都府大)
