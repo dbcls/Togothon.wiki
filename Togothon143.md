@@ -73,3 +73,4 @@
 * 浅野由衣 (SWALLOW) 1日目のみ
 * 仲里猛留（NITE）2日目のみ
 * Gos Micklem (DBCLS/U.Cambridge)
+* 申在紋 (DBCLS)
