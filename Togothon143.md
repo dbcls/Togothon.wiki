@@ -74,4 +74,4 @@
 * 仲里猛留（NITE）2日目のみ
 * Gos Micklem (DBCLS/U.Cambridge)
 * 申在紋 (DBCLS)
-* Marlon Aldair　Arciniega Sanchez　(LIIGH)2日目のみ
+* Marlon Aldair　Arciniega Sanchez (LIIGH)2日目のみ
