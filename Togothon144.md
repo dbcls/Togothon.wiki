@@ -3,7 +3,7 @@
 ## 開催概要
 
 * 開催期間： 2024年9月26日（木）〜27日（金）
-* 開催場所： DBCLS柏（予定） & オンライン (ハイブリッド開催）
+* 開催場所： DBCLS柏 & オンライン (ハイブリッド開催）
 * 開催連絡： [Togothon Slack](https://togothon.slack.com/)の `#announcements` チャンネルを参照ください
 * 主催: DBCLS
 
@@ -30,3 +30,4 @@
 * 細田正恵 (DBCLS)
 * 田村啓太 (広島大)
 * 千葉啓和 (DBCLS)
+* 高月照江 (DBCLS)
