@@ -34,3 +34,6 @@
 * 西田孝三 (農工大、GAJ、理研)
 * 岡別府陽子 (OKBP)
 * 三浦信明（名古屋大学）
+* 中前和恭（PtBio, 広島大学）
+* 大貫永輝（PtBio, 広島大学）
+* Joshua Chew Jay Han（PtBio）
