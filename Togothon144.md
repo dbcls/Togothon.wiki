@@ -37,3 +37,4 @@
 * 中前和恭（PtBio, 広島大学）
 * 大貫永輝（PtBio, 広島大学）
 * Joshua Chew Jay Han（PtBio）
+* 小野浩雅（PtBio）(26日のみ)
