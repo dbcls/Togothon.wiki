@@ -38,3 +38,4 @@
 * 大貫永輝（PtBio, 広島大学）
 * Joshua Chew Jay Han（PtBio）
 * 小野浩雅（PtBio）(26日のみ)
+* 福島敦史（京都府大）（27日のみ）
