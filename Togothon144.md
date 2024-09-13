@@ -39,3 +39,4 @@
 * Joshua Chew Jay Han（PtBio）
 * 小野浩雅（PtBio）(26日のみ)
 * 福島敦史（京都府大）（27日のみ）
+* Gos Micklem (DBCLS/U. Cambridge) (26日のみ)
