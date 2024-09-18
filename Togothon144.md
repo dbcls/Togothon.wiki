@@ -41,3 +41,4 @@
 * 福島敦史（京都府大）（27日のみ）
 * Gos Micklem (DBCLS/U. Cambridge) (26日のみ)
 * 山本謙太郎（GAJ）（27日のみ）
+* 佐久間桂子 (DBCLS)
