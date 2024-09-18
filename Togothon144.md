@@ -42,3 +42,4 @@
 * Gos Micklem (DBCLS/U. Cambridge) (26日のみ)
 * 山本謙太郎（GAJ）（27日のみ）
 * 佐久間桂子 (DBCLS)
+* 建石由佳 (NBDC)
