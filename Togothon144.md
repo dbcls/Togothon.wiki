@@ -64,4 +64,3 @@
 * 藤原豊史(DBCLS)(27日のみ)
 * 尾崎遼（筑波大）(27日のみ)
 * 浅野由衣（Swallow）(26日のみ)
-* Gos Micklem (DBCLS, U. Cambridge) (26日のみ)
