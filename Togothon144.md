@@ -46,6 +46,7 @@
 * 井手隆広 (NBDC　27日のみ)
 * 永野朗夫（PENQE）
 * 行事光（PENQE）（27日のみ）
+* Feriau Lucas（PENQE）（27日のみ）
 * 河合洋介 (NCGM)(26日のみ）
 * 池田秀也 (DBCLS)
 * 山本泰智 (DBCLS)
