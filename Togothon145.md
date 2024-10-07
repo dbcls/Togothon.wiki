@@ -35,3 +35,4 @@
 * 鐘ヶ江弘美(NARO)
 * Cyril Pommier(INRAE)
 * 趙 奕冲（東京大学）
+* 佐久間桂子 (DBCLS)
