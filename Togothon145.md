@@ -34,3 +34,4 @@
 * 細田正恵(DBCLS)
 * 鐘ヶ江弘美(NARO)
 * Cyril Pommier(INRAE)
+* 趙 奕冲（東京大学）
