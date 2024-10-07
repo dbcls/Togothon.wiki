@@ -32,4 +32,5 @@
 * 吉沢明康 (新潟大)
 * 箕輪真理(DBCLS)多分17日のみ
 * 細田正恵(DBCLS)
-
+* 鐘ヶ江弘美(NARO)
+* Cyril Pommier(INRAE)
