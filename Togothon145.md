@@ -44,3 +44,4 @@
 * 三橋信孝 (DBCLS)
 * 八谷剛史 (GAJ) 18日のみ
 * 永野朗夫（PENQE）
+* Priscilla Joanne（東京大学）
