@@ -43,7 +43,7 @@
 * 山本泰智 (DBCLS)
 * 三橋信孝 (DBCLS)
 * 八谷剛史 (GAJ) 18日のみ
-* 永野朗夫（PENQE）
+* 永野朗夫（PENQE）17日のみ
 * Priscilla Joanne（東京大学）
 * 岡別府陽子 （OKBP）
 * 田村啓太 (広島大)
