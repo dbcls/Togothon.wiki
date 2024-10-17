@@ -12,8 +12,8 @@
 場所未定のままの場合は、基本的に DBCLS 柏の葉キャンパス駅前での開催となります。
 
 * 2024-10-17〜18 [[Togothon145]] @ DBCLS柏
-* 2024-11-18〜19 [[Togothon146]] @ 未定
-* 2024-12-19〜20 Togothon147 @ 未定
+* 2024-11-18〜19 [[Togothon146]] @ DBCLS柏
+* 2024-12-19〜20 Togothon147 @ DBCLS柏
 
 
 ※ 次回以降の開催予定更新時には[GitHub Pages](https://dbcls.github.io/Togothon/)の[ソース](https://github.com/dbcls/Togothon/blob/main/src/markdown/schedule.md)も書き換えること（SEO対策）
