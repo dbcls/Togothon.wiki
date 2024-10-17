@@ -3,7 +3,7 @@
 ## 開催概要
 
 * 開催期間： 2024年11月18日（月）〜19日（火）
-* 開催場所： 未定 & オンライン (ハイブリッド開催）
+* 開催場所： DBCLS柏 & オンライン (ハイブリッド開催）
 * 開催連絡： [Togothon Slack](https://togothon.slack.com/)の `#announcements` チャンネルを参照ください
 * 主催: DBCLS
 
