@@ -53,3 +53,4 @@
 * 梅原千慶 (GENEX) (20日のみ)
 * 藤原豊史 (DBCLS)
 * 池田秀也 (DBCLS)
+* 松本翔太（Swallow Design Studio）（20日のみ）
