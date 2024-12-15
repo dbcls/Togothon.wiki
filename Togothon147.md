@@ -54,3 +54,4 @@
 * 藤原豊史 (DBCLS)
 * 池田秀也 (DBCLS)
 * 松本翔太（Swallow Design Studio）（20日のみ）
+* 永積輝 (早稲田) (19日のみ)
