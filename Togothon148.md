@@ -2,7 +2,7 @@
 
 ## 開催概要
 
-* 開催期間： 2025年1月27日（月）〜28日（日）
+* 開催期間： 2025年1月27日（月）〜28日（火）
 * 開催場所： GLOBAL LIFESCIENCE HUB　カンファレンスルーム & オンライン (ハイブリッド開催）
   * [東京都中央区日本橋室町三丁目2番1号　日本橋室町三井タワー7階](https://www.link-j.org/access/globalhub.html)
 * 開催連絡： [Togothon Slack](https://togothon.slack.com/)の `#announcements` チャンネルを参照ください
