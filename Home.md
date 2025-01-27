@@ -12,7 +12,7 @@
 場所未定のままの場合は、基本的に DBCLS 柏の葉キャンパス駅前での開催となります。
 
 * 2025-01-27〜28 [[Togothon148]] @ GLOBAL LIFESCIENCE HUB　カンファレンスルーム (日本橋室町)
-* 2025-02-20〜21 Togothon149 @ 一橋講堂会議室201・202
+* 2025-02-20〜21 [[Togothon149]] @ 一橋講堂会議室201・202
 * 2025-03-24〜25 Togothon150 @ 京都大学東京オフィス（予定）
 
 ※ 次回以降の開催予定更新時には[GitHub Pages](https://dbcls.github.io/Togothon/)の[ソース](https://github.com/dbcls/Togothon/blob/main/src/markdown/schedule.md)も書き換えること（SEO対策）
