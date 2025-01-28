@@ -4,7 +4,7 @@
 
 * 開催期間： 2025年2月20日（木）〜21日（金）
 * 開催場所： 一橋大学一橋講堂[会議室201・202](https://www.hit-u.ac.jp/hall/facilityconference.html) & オンライン (ハイブリッド開催）
-  * [一橋大学一橋講堂](https://www.hit-u.ac.jp/hall/accessjp.html) (〒101-8439　東京都千代田区一ツ橋 2-1-2　学術総合センター2階）NIIが入っている建物です
+  * [一橋大学一橋講堂](https://www.hit-u.ac.jp/hall/accessjp.html) (〒101-8439　東京都千代田区一ツ橋 2-1-2　学術総合センター2階) NIIが入っている建物です
 * 開催連絡： [Togothon Slack](https://togothon.slack.com/)の `#announcements` チャンネルを参照ください
 * 主催: DBCLS
 
