@@ -50,4 +50,4 @@
 * 設樂洋爾 (えにしテック)
 * 鐘ケ江弘美 (NARO) 2/21のみ
 * 櫛田達矢（理研BRC）20日14時半まで，21日未定
-* Goa Micklem (University of Cambridge)
+* Gos Micklem (University of Cambridge)
