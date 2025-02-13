@@ -52,3 +52,4 @@
 * 櫛田達矢（理研BRC）20日14時半まで，21日未定
 * Gos Micklem (University of Cambridge)
 * 加藤雅樹（理研）2/20日のみ
+* 建石由佳（NBDC）2/20日のみ
