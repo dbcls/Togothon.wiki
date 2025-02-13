@@ -53,3 +53,4 @@
 * Gos Micklem (University of Cambridge)
 * 加藤雅樹（理研）2/20日のみ
 * 建石由佳（NBDC）2/20日のみ
+* 永積輝（早稲田）
