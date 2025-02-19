@@ -68,4 +68,4 @@
 * Priscilla Joanne (東京大）21日のみ
 * 大石直哉 (DOGRUN)
 * 鎌田航毅 (東京大)
-* 山本泰智 (DBCLS)
+* 山本泰智 (DBCLS)　20日のみ
