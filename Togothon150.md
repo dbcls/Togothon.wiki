@@ -3,7 +3,10 @@
 ## 開催概要
 
 * 開催期間： 2025年3月24日（月）〜25日（火）
-* 開催場所： 京都大学東京オフィス
+* 開催場所： [京都大学 東京オフィス](https://www.kyoto-u.ac.jp/ja/about/facilities/campus/tokyo-office) 大会議室AB & オンライン (ハイブリッド開催）
+  *  [千代田区丸の内1-5-1 新丸の内ビルディング 10階](https://www.kyoto-u.ac.jp/ja/about/facilities/campus/tokyo-office/access) 
+  * B1Fのオフィス専用入口からエスカレーターで1Fへ上がり、受付なしでそのまま１０階会議室までお越しください。会場内で付けていただくストラップをお渡しします
+  * 大会議室A/B以外の会議室はご利用になれません（有料です）
 * 開催連絡： [Togothon Slack](https://togothon.slack.com/)の `#announcements` チャンネルを参照ください
 * 主催: DBCLS
 
