@@ -34,3 +34,4 @@
 * 五斗進 (DBCLS)
 * 佐久間桂子 (DBCLS)
 * 高月照江 (DBCLS)
+* 細田正恵 (DBCLS)
