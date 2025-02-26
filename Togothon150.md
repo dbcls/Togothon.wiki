@@ -3,7 +3,7 @@
 ## 開催概要
 
 * 開催期間： 2025年3月24日（月）〜25日（火）
-* 開催場所： 日本橋ライフサイエンスハブ & オンライン (ハイブリッド開催）ー会場が変更になりましたー
+* 開催場所： 日本橋ライフサイエンスハブ & オンライン (ハイブリッド開催）ー会場が変更になりました(2025.2.25updated)ー
   * [COREDO室町3, 8階](https://www.link-j.org/access/hub.html) D会議室（B+C）
   * **注意**： これまで数回利用している GLOBAL LIFESCIENCE HUB ではありません
 * 開催連絡： [Togothon Slack](https://togothon.slack.com/)の `#announcements` チャンネルを参照ください
