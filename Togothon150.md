@@ -35,3 +35,4 @@
 * 佐久間桂子 (DBCLS)
 * 高月照江 (DBCLS)
 * 細田正恵 (DBCLS)
+* 池田秀也 (DBCLS)
