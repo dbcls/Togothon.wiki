@@ -46,3 +46,4 @@
 * 山本泰智 (DBCLS)
 * 小野浩雅（PtBio/広島大）
 * 千葉啓和 (DBCLS)
+* 田中聡 (Trans-IT)
