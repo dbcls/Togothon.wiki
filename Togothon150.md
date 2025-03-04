@@ -48,3 +48,4 @@
 * 千葉啓和 (DBCLS)
 * 田中聡 (Trans-IT) 24日のみ
 * 吉沢明康 (新潟大)
+* Priscilla Joanne (東京大）
