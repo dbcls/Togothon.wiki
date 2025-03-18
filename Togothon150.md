@@ -49,7 +49,7 @@
 * 千葉啓和 (DBCLS)
 * 田中聡 (Trans-IT) 24日のみ
 * 吉沢明康 (新潟大)
-* Priscilla Joanne (東京大）
+* Priscilla Joanne (東京大）24日のみ
 * 加藤雅樹（理研）24日のみ
 * 櫛田達矢（理研BRC）24日のみ
 * 永積輝 (早稲田)
