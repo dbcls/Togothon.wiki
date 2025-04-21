@@ -69,3 +69,7 @@
 * 福井雅基 (Sator) 22日のみ
 * 大石直哉 (DOGRUN)
 * 三橋信孝 (DBCLS)
+* 小野浩雅 (PtBio)
+* 石井敦浩 (PtBio)
+
+
