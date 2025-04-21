@@ -71,5 +71,6 @@
 * 三橋信孝 (DBCLS)
 * 小野浩雅 (PtBio)
 * 石井敦浩 (PtBio)
+* 金城玲（Anima Machina）
 
 
