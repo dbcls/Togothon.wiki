@@ -39,3 +39,5 @@
 * 山本謙太郎（GAJ）19日のみ
 * 細田正恵 (DBCLS)
 * 八谷剛史 (GAJ) 19日のみ
+* 川本祥子（NIG)
+* Pierre Larmande(AgroLD (IRD/CIRAD/Univ. Montpellier))
