@@ -41,3 +41,4 @@
 * 八谷剛史 (GAJ) 19日のみ
 * 川本祥子（NIG)
 * Pierre Larmande (AgroLD (IRD/CIRAD/Univ. Montpellier))
+* 鐘ヶ江弘美（NARO) 20日のみ
