@@ -40,4 +40,4 @@
 * 細田正恵 (DBCLS)
 * 八谷剛史 (GAJ) 19日のみ
 * 川本祥子（NIG)
-* Pierre Larmande(AgroLD (IRD/CIRAD/Univ. Montpellier))
+* Pierre Larmande (AgroLD (IRD/CIRAD/Univ. Montpellier))
