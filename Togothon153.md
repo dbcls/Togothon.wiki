@@ -43,3 +43,4 @@
 * Pierre Larmande (AgroLD (IRD/CIRAD/Univ. Montpellier))
 * 鐘ヶ江弘美（NARO) 20日のみ
 * 小野田智（YOHAK）19日のみ
+* 森宙史 (遺伝研) 20日のみ
