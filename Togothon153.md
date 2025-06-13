@@ -52,3 +52,4 @@
 * 石井学 (GAJ)
 * 加藤雅樹 (理研）20日のみ
 * Priscilla Joanne (東大）
+* 大石直哉 (DOGRUN)
