@@ -55,3 +55,4 @@
 * Priscilla Joanne (東大）
 * 大石直哉 (DOGRUN)
 * 建石由佳 (N/A) 19日のみ
+* 佐藤大輔 (KMNHS)
