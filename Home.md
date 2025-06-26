@@ -44,9 +44,9 @@
 ### 2024年度
 
 2024年度採択（育成型）
-* [AI駆動型データキュレーションによる持続可能な中分子相互作用統合データベースの開発](https://biosciencedbc.jp/funding/project/202401.html) 池田　和由
-* [細胞レベルの機能・表現型と遺伝子発現を関連付ける「Cell IO」データベースの開発](https://biosciencedbc.jp/funding/project/202402.html) 尾崎　遼
-* [創発的再解析のためのメタボローム統合データベース](https://biosciencedbc.jp/funding/project/202403.html) 早川　英介
+* [AI駆動型データキュレーションによる持続可能な中分子相互作用統合データベースの開発](https://biosciencedbc.jp/funding/project/202401.html) 池田 和由
+* [細胞レベルの機能・表現型と遺伝子発現を関連付ける「Cell IO」データベースの開発](https://biosciencedbc.jp/funding/project/202402.html) 尾崎 遼
+* [創発的再解析のためのメタボローム統合データベース](https://biosciencedbc.jp/funding/project/202403.html) 早川 英介
 
 ### 2023年度
 
