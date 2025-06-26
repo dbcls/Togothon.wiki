@@ -31,7 +31,7 @@
 
 重要なアナウンスなどは[国内版バイオハッカソンのメーリングリスト](https://groups.google.com/d/forum/biohackathon-jp)で通知することがありますので、興味ある方は各自ご登録頂ければと思います。参加や退会は自由、投稿内容は参加者だけに公開となっています。
 
-## 統合化推進プログラム
+## [統合化推進プログラム](https://biosciencedbc.jp/funding/program/dicp/) DICP
 
 ### 2025年度
 
