@@ -33,27 +33,41 @@
 
 ## 統合化推進プログラム
 
+### 2025年度
+
+2025年度採択（育成型）
+
+* [大規模言語モデルを活用した病的スプライシング変異データベースの自律的構築](https://biosciencedbc.jp/funding/project/202501.html) 白石 友一 - https://sscvdb.io/
+* [4Dゲノム状態の理解と可視化を支援するデータベースの構築](https://biosciencedbc.jp/funding/project/202502.html) 新海 創也
+* [化合物と個体をつなぐ毒性病理画像データベースCuraToxii の開発](https://biosciencedbc.jp/funding/project/202503.html) 水野 忠快
+
+### 2024年度
+
+2024年度採択（育成型）
+* [AI駆動型データキュレーションによる持続可能な中分子相互作用統合データベースの開発](https://biosciencedbc.jp/funding/project/202401.html) 池田　和由
+* [細胞レベルの機能・表現型と遺伝子発現を関連付ける「Cell IO」データベースの開発](https://biosciencedbc.jp/funding/project/202402.html) 尾崎　遼
+* [創発的再解析のためのメタボローム統合データベース](https://biosciencedbc.jp/funding/project/202403.html) 早川　英介
+
 ### 2023年度
 
 [2023年度新規採択研究開発課題](https://www.jst.go.jp/pr/info/info1609/pdf/info1609.pdf)
 
-* ATTED-II: 非モデル植物のための遺伝子ネットワーク情報活用基盤 (大林)
-* Japanese Open Genome Omics Platform: 日本人塩基配列情報の公開可能なゲノム・オミクス情報基盤による双方向型研究教育データベース開発と国際連携 (長崎)
-* Spatial Genomics Atlas of Cells and Tissues: 空間オミックスデータ解析用データベースの開発 (Vandenbon)
-* jPOST prime: コミュニティ連携を基盤とするプロテオームデータベース環境の実現 (石濱)
-* Shin-Mass Bank: 次世代低分子マススペクトルデータベース シン・マスバンクの構築 (松田)
+* ATTED-II: 非モデル植物のための遺伝子ネットワーク情報活用基盤 (大林) - https://atted.jp/
+* Japanese Open Genome Omics Platform: 日本人塩基配列情報の公開可能なゲノム・オミクス情報基盤による双方向型研究教育データベース開発と国際連携 (長崎) - https://jogo.csml.org/
+* Spatial Genomics Atlas of Cells and Tissues: 空間オミックスデータ解析用データベースの開発 (Vandenbon) - https://genomics.virus.kyoto-u.ac.jp/sgact/
+* jPOST prime: コミュニティ連携を基盤とするプロテオームデータベース環境の実現 (石濱) - https://jpostdb.org/
+* Shin-Mass Bank: 次世代低分子マススペクトルデータベース シン・マスバンクの構築 (松田) - https://shin.massbank.jp/
 
 ### 2022年度
 
 [2022年度新規採択研究開発課題](https://biosciencedbc.jp/news/20220401-03.html)
 
-* SSBD: バイオイメージングデータのグローバルなデータ共有システムの構築 (大浪)
-* シスエレメントDB(仮): 細胞ごとの多様な活性やゲノム変異・多型との関連を探索できるシスエレメント・データベースの開発 (粕川）
-* KEGG MEDICUS: ヒトゲノム・病原体ゲノムと疾患・医薬品をつなぐ統合データベース (金久)
-* [GlyCosmos Portal](Glyco): 異分野融合を志向した糖鎖科学ポータルのデータ拡充と品質向上	 (木下)
-* PDBj: 蛋白質構造データバンクのデータ駆動型研究基盤への拡張 (栗栖)
-* Microbiome Datahub: マイクロバイオーム研究を先導するハブを目指した微生物統合データベースの特化型開発 (森)
-
+* SSBD: バイオイメージングデータのグローバルなデータ共有システムの構築 (大浪) - https://ssbd.riken.jp/database/
+* シスエレメントDB(仮): 細胞ごとの多様な活性やゲノム変異・多型との関連を探索できるシスエレメント・データベースの開発 (粕川） - https://fanta.bio/
+* KEGG MEDICUS: ヒトゲノム・病原体ゲノムと疾患・医薬品をつなぐ統合データベース (金久) - https://www.kegg.jp/kegg/medicus/
+* GlyCosmos Portal: 異分野融合を志向した糖鎖科学ポータルのデータ拡充と品質向上 (木下) - https://glycosmos.org/
+* PDBj: 蛋白質構造データバンクのデータ駆動型研究基盤への拡張 (栗栖) - https://pdbj.org/
+* Microbiome Datahub: マイクロバイオーム研究を先導するハブを目指した微生物統合データベースの特化型開発 (森) - https://mdatahub.org/
 
 ### 終了
 
