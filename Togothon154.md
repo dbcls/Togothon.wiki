@@ -31,3 +31,6 @@
 * 守屋勇樹 (DBCLS)
 * 岡別府陽子 (OKBP)
 * 五斗進 (DBCLS)
+* 箕輪真理 (DBCLS)
+* 佐久間桂子 (DBCLS)
+
