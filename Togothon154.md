@@ -42,3 +42,4 @@
 * 金城玲 (Anima Machina)
 * 永野朗夫（PENQE）
 * 小野浩雅（PtBio）
+* 川嶋実苗 (DBCLS)
