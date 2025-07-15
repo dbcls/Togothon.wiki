@@ -40,3 +40,4 @@
 * 山本謙太郎（GAJ）28日のみ
 * 鐘ヶ江弘美 (NARO)
 * 金城玲 (Anima Machina)
+* 永野朗夫（PENQE）
