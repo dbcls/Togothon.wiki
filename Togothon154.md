@@ -41,3 +41,4 @@
 * 鐘ヶ江弘美 (NARO)
 * 金城玲 (Anima Machina)
 * 永野朗夫（PENQE）
+* 小野浩雅（PtBio）
