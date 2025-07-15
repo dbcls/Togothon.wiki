@@ -39,3 +39,4 @@
 * 三橋信孝 (DBCLS)
 * 山本謙太郎（GAJ）28日のみ
 * 鐘ヶ江弘美 (NARO)
+* 金城玲 (Anima Machina)
