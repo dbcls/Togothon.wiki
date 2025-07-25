@@ -55,3 +55,4 @@
 * Cyril Pommier（INRAE）
 * 竹崎あかね（NARO)
 * 大石直哉（DOGRUN)
+* 小野田智 (YOHAK) 28日のみ
