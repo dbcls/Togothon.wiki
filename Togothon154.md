@@ -54,3 +54,4 @@
 * 森宙史（遺伝研）29日のみ
 * Cyril Pommier（INRAE）
 * 竹崎あかね（NARO)
+* 大石直哉（DOGRUN)
