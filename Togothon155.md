@@ -29,3 +29,4 @@
 * 川島秀一 (DBCLS)
 * 守屋勇樹 (DBCLS)
 * 金城玲（Anima Machina) 8/26のみ
+* 佐藤大輔 (KMNHS)
