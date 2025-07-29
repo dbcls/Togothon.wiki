@@ -30,3 +30,4 @@
 * 守屋勇樹 (DBCLS)
 * 金城玲（Anima Machina) 8/26のみ
 * 佐藤大輔 (KMNHS)
+* 岡別府陽子 (OKBP)
