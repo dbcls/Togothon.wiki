@@ -31,3 +31,8 @@
 * 金城玲（Anima Machina) 8/26のみ
 * 佐藤大輔 (KMNHS)
 * 岡別府陽子 (OKBP)
+* 佐久間桂子 (DBCLS)
+* 箕輪真理 (DBCLS)
+* 三橋信孝 (DBCLS)
+* 川嶋実苗 (DBCLS)
+
