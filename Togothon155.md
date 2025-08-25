@@ -56,7 +56,6 @@
 * 梅原千慶 (GENEX)　26日のみ
 * 森岡勝樹 (DBCLS)　
 * 末竹裕貴 (Sator)　
-* 千葉啓和 (DBCLS)　26日のみ
 * 小野浩雅 (PtBio)25日のみ
 * 浅野由衣 (Swallow)25日のみ
 * 藤原豊史 (DBCLS)
