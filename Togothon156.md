@@ -31,3 +31,4 @@
 * 三橋信孝 (DBCLS)
 * 池田秀也 (DBCLS)
 * 箕輪真理 (DBCLS)
+* 五斗進 (DBCLS)
