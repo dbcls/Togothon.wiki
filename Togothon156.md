@@ -33,3 +33,4 @@
 * 箕輪真理 (DBCLS)
 * 五斗進 (DBCLS)
 * 岡別府陽子 (OKBP)
+* 金城玲（Anima Machina)
