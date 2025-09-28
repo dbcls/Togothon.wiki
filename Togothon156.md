@@ -61,6 +61,7 @@
 * 小野田智 (YOHAK) 29日午後のみ
 * 大石直哉 (DOGRUN)
 * 森岡勝樹 (DBCLS)
+* 千葉啓和 (DBCLS)
 * 末竹裕貴 (Sator)
 * 福井雅基 (Sator) 29日午後のみ
 * Gos Micklem (U. Cambridge/DBCLS) 29日午後のみ/30日午後のみ 
