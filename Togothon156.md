@@ -31,7 +31,7 @@
 * 三橋信孝 (DBCLS)
 * 池田秀也 (DBCLS)
 * 箕輪真理 (DBCLS)
-* 五斗進 (DBCLS)
+* 五斗進 (DBCLS) 30日のみ
 * 岡別府陽子 (OKBP)
 * 金城玲（Anima Machina)
 * 佐久間桂子 (DBCLS)
