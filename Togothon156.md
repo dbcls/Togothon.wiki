@@ -65,3 +65,5 @@
 * 末竹裕貴 (Sator)
 * 福井雅基 (Sator) 29日午後のみ
 * Gos Micklem (U. Cambridge/DBCLS) 29日午後のみ/30日午後のみ 
+* 仲里猛留 (NITE)　30日のみ
+* 大塚梨沙 (NITE)　30日のみ
