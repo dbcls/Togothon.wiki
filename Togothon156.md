@@ -64,7 +64,8 @@
 * 千葉啓和 (DBCLS)
 * 末竹裕貴 (Sator)
 * 福井雅基 (Sator) 29日午後のみ
-* Gos Micklem (U. Cambridge/DBCLS) 29日午後のみ/30日午後のみ 
+* Gos Micklem (U. Cambridge/DBCLS) 29日午後のみ/30日午後のみ
+* 高木利久（富山国際大学）29日のみ 
 * 仲里猛留 (NITE)　30日のみ
 * 大塚梨沙 (NITE)　30日のみ
 * 小野浩雅（PtBio）30日のみ
