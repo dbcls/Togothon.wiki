@@ -28,3 +28,4 @@
 * 坊農秀雅 (広島大学・DBCLS)
 * 佐藤大輔 (KMNHS)
 * 池田秀也 (DBCLS)
+* 金城玲(Anima Machina)
