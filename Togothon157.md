@@ -30,3 +30,4 @@
 * 池田秀也 (DBCLS)
 * 金城玲(Anima Machina)
 * 五斗進 (DBCLS)
+* 岡別府陽子 (OKBP)
