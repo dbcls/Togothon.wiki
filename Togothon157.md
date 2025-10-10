@@ -27,7 +27,7 @@
 * 守屋勇樹 (DBCLS)
 * 坊農秀雅 (広島大学・DBCLS)
 * 佐藤大輔 (KMNHS)
-* 池田秀也 (DBCLS)
+* 池田秀也 (DBCLS) (24 日のみ)
 * 金城玲(Anima Machina)
 * 五斗進 (DBCLS)
 * 岡別府陽子 (OKBP)
