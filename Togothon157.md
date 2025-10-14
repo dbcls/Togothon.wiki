@@ -31,3 +31,4 @@
 * 金城玲(Anima Machina)
 * 五斗進 (DBCLS)
 * 岡別府陽子 (OKBP)
+* 高月照江 (DBCLS)
