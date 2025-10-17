@@ -47,4 +47,5 @@
 * 箕輪真理 (DBCLS)
 * 藤原豊史 (DBCLS)
 * 三橋信孝 (DBCLS)
+* 田中聡 (Trans-IT) (23日のみ)
  
