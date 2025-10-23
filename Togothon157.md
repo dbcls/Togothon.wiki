@@ -14,7 +14,7 @@
 
 ## 進捗報告
 
-* Togothon157[スライド]にテンプレートを用意しましたので適宜追加ください
+* Togothon157[スライド](https://docs.google.com/presentation/d/1z9oKM0eju8j_J1zFElvw5nyA8SKF0q2h7_FkMghyC7I/edit?usp=sharing)にテンプレートを用意しましたので適宜追加ください
 * [Togothon Zoom](https://us02web.zoom.us/j/84308075034?pwd=b0RhSEtBVE1vU1hzazBuZXZkRnhVUT09) 2023-03-22 更新、無期限
 * [Slackの招待リンク](https://join.slack.com/t/togothon/shared_invite/zt-1pkd0g1zr-YBPuArf8pLwNLhRvvcBl0A) 2023-03-22更新、無期限
 
