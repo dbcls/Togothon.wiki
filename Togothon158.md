@@ -31,3 +31,4 @@
 * 岡別府陽子 (OKBP)
 * 金城玲（Anima Machina）
 * 細田正恵 (DBCLS)
+* 山本泰智 (DBCLS)
