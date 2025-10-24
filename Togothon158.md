@@ -29,3 +29,4 @@
 * 川島秀一 (DBCLS)
 * 守屋勇樹 (DBCLS)
 * 岡別府陽子 (OKBP)
+* 金城玲（Anima Machina）
