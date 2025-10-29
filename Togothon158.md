@@ -32,3 +32,4 @@
 * 金城玲（Anima Machina）
 * 細田正恵 (DBCLS)
 * 山本泰智 (DBCLS)
+* 横山貴央 (GMO)
