@@ -42,3 +42,5 @@
 * 永野朗夫（PENQE）
 * 池田秀也 (DBCLS)
 * 高月照江 (DBCLS)
+* 箕輪真理 (DBCLS)
+
