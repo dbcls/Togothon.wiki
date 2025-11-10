@@ -44,4 +44,4 @@
 * 高月照江 (DBCLS)
 * 箕輪真理 (DBCLS)
 * 五斗進 (DBCLS)
-
+* 佐藤大輔 (KMNHS)
