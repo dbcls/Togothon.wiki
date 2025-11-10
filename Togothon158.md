@@ -43,4 +43,5 @@
 * 池田秀也 (DBCLS)
 * 高月照江 (DBCLS)
 * 箕輪真理 (DBCLS)
+* 五斗進 (DBCLS)
 
