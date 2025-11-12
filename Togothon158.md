@@ -51,3 +51,4 @@
 * 千葉啓和 (DBCLS)
 * 川嶋実苗（DBCLS)
 * 森岡勝樹（DBCLS)
+* 藤原豊史（DBCLS)
