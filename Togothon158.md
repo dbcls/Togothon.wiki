@@ -49,3 +49,4 @@
 * 小野浩雅（PtBio）
 * 三橋信孝（DBCLS)
 * 千葉啓和 (DBCLS)
+* 川嶋実苗（DBCLS)
