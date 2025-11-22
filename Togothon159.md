@@ -29,3 +29,4 @@
 * 守屋勇樹 (DBCLS)
 * 細田正恵 (DBCLS)
 * 岡別府陽子 (OKBP)
+* 金城玲(Anima Machina)
