@@ -37,3 +37,4 @@
 * 箕輪真理 (DBCLS)
 * 池田秀也 (DBCLS)
 * 五斗進 (DBCLS)
+* 末竹裕貴 (Sator)
