@@ -30,7 +30,7 @@
 * 池田秀也 (DBCLS) (24 日のみ)
 * 金城玲(Anima Machina)
 * 五斗進 (DBCLS)
-* 岡別府陽子 (OKBP)
+* 岡別府陽子 ([OKBP](https://www.okbp.jp/))
 * 高月照江 (DBCLS)
 * 佐久間桂子 (DBCLS)
 * 三浦信明（富山国際大学）（23日のみ）
