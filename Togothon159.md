@@ -28,7 +28,7 @@
 * 川島秀一 (DBCLS)
 * 守屋勇樹 (DBCLS)
 * 細田正恵 (DBCLS)
-* 岡別府陽子 (OKBP)
+* 岡別府陽子 (<font color="grey">OKBP</font>)
 * 金城玲(Anima Machina)
 * 佐久間桂子 (DBCLS)
 * 設樂洋爾（えにしテック）23日のみ
