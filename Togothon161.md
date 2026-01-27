@@ -4,6 +4,8 @@
 
 * 開催期間： 2026年2月26日（木）〜27日（金）
 * 開催場所：  [CRIK信濃町](https://crik.keio.ac.jp/)ラウンジ & オンライン (ハイブリッド開催）
+  * CRIK信濃町は大学病院の中にあります。病院正面玄関からお入りいただき、総合案内裏手の院内エレベータで9階にお越しください。病院1階フロアマップ（ [https://www.hosp.keio.ac.jp/about/shisetsu/pdf/map_1f.pdf](https://www.hosp.keio.ac.jp/about/shisetsu/pdf/map_1f.pdf%EF%BC%89) )
+  * CRIK信濃町内はマスク着用フリーですが、病院内を移動いただく際にマスクが必要となりますので着用にご協力くださいませ。
 * 開催連絡： [Togothon Slack](https://togothon.slack.com/)の `#announcements` チャンネルを参照ください
 * 主催: DBCLS
 
