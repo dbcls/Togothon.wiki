@@ -33,3 +33,4 @@
 * 佐藤大輔 (KMNHS)
 * 吉沢明康（新潟大学）
 * Priscilla Joanne (東京大学)
+* 川嶋実苗 (DBCLS)
