@@ -35,3 +35,4 @@
 * Priscilla Joanne (東京大学)
 * 川嶋実苗 (DBCLS)
 * 久冨竜護（マコトグループ）
+* 永野朗夫（PENQE）
