@@ -55,3 +55,4 @@
 * 藤原豊史 (DBCLS)
 * 森岡勝樹 (DBCLS)
 * 池田秀也 (DBCLS)
+* 三橋信孝 (DBCLS)
