@@ -17,8 +17,6 @@
 * 2026-05-28〜29 Togothon164
 * 2026-06-18〜19 Togothon165
 
-
-
 ※ 次回以降の開催予定更新時には[GitHub Pages](https://dbcls.github.io/Togothon/)の[ソース](https://github.com/dbcls/Togothon/blob/main/src/markdown/schedule.md)も書き換えること（SEO対策）
 
 ## オンラインツール
