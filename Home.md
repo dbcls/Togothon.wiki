@@ -13,9 +13,9 @@
 
 * 2026-02-26〜27 [[Togothon161]] @ [CRIK信濃町](https://crik.keio.ac.jp/)ラウンジ
 * 2026-03-23〜24 [[Togothon162]] @ DBCLS柏（予定）
-* 2026-04-27〜28 Togothon163
-* 2026-05-28〜29 Togothon164
-* 2026-06-18〜19 Togothon165
+* 2026-04-27〜28 Togothon163 @ 未定
+* 2026-05-28〜29 Togothon164 @ 未定
+* 2026-06-18〜19 Togothon165 @ 未定
 
 ※ 次回以降の開催予定更新時には[GitHub Pages](https://dbcls.github.io/Togothon/)の[ソース](https://github.com/dbcls/Togothon/blob/main/src/markdown/schedule.md)も書き換えること（SEO対策）
 
