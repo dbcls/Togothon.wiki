@@ -27,3 +27,4 @@
 * 川島秀一 (DBCLS)
 * 守屋勇樹 (DBCLS)
 * 佐藤大輔 (KMNHS)
+* 金城玲(Anima Machina)
