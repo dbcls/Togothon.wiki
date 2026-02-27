@@ -3,7 +3,7 @@
 ## 開催概要
 
 * 開催期間： 2026年3月23日（月）〜24日（火）
-* 開催場所：  DBCLS柏（予定） & オンライン (ハイブリッド開催）
+* 開催場所：  DBCLS柏 & オンライン (ハイブリッド開催）
 * 開催連絡： [Togothon Slack](https://togothon.slack.com/)の `#announcements` チャンネルを参照ください
 * 主催: DBCLS
 
