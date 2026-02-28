@@ -29,3 +29,4 @@
 * 佐藤大輔 (KMNHS)
 * 金城玲(Anima Machina)
 * 五斗進 (DBCLS)
+* 岡別府陽子 (OKBP)
