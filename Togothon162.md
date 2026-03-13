@@ -43,3 +43,4 @@
 * 佐久間桂子 (DBCLS)
 * 細田正恵 (DBCLS)
 * 三橋信孝 (DBCLS)
+* 池田秀也 (DBCLS)
