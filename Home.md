@@ -51,7 +51,7 @@
 
 * ATTED-II: 非モデル植物のための遺伝子ネットワーク情報活用基盤 (大林) - https://atted.jp/
 * Japanese Open Genome Omics Platform: 日本人塩基配列情報の公開可能なゲノム・オミクス情報基盤による双方向型研究教育データベース開発と国際連携 (長崎) - https://jogo.csml.org/
-* Spatial Genomics Atlas of Cells and Tissues: 空間オミックスデータ解析用データベースの開発 (Vandenbon) - https://genomics.virus.kyoto-u.ac.jp/sgact/
+* Spatial Genomics Atlas of Cells and Tissues: 空間オミックスデータ解析用データベースの開発 (Vandenbon) - https://genomics.virus.kyoto-u.ac.jp/deepspacedb/
 * jPOST prime: コミュニティ連携を基盤とするプロテオームデータベース環境の実現 (石濱) - https://jpostdb.org/
 * Shin-Mass Bank: 次世代低分子マススペクトルデータベース シン・マスバンクの構築 (松田) - https://shin.massbank.jp/
 
