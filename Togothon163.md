@@ -37,3 +37,4 @@
 * 横井翔 (NARO)
 * 佐久間桂子 (DBCLS)
 * 箕輪真理 (DBCLS)
+* 高月照江 (DBCLS)
