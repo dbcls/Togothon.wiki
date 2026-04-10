@@ -42,3 +42,4 @@
 * 末竹裕貴 (Sator)
 * 山本泰智 (DBCLS)
 * 永野朗夫（PENQE）
+* 池田秀也 (DBCLS)
