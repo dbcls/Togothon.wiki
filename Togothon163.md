@@ -50,3 +50,4 @@
 * 千葉啓和 (DBCLS)
 * 三橋信孝（DBCLS）
 * 五斗進（DBCLS）
+* 大石直哉（DOGRUN）
