@@ -29,6 +29,14 @@
 
 ## [統合化推進プログラム](https://biosciencedbc.jp/funding/program/dicp/) DICP
 
+### 2026年度
+
+2026年度採択（育成型）
+
+* [JoGo-Next：国際標準に向けたヒトハプロタイプデータベース構築とAI活用](https://biosciencedbc.jp/funding/project/202601.html) 長﨑 正朗
+* [AI駆動型RNA創薬を支援するマルチモーダルデータベースの構築](https://biosciencedbc.jp/funding/project/202602.html) 浜田 道昭
+* [MDデータの共有と再利用を支えるデータ・モデル基盤の構築](https://biosciencedbc.jp/funding/project/202603.html) 松永 康佑
+
 ### 2025年度
 
 2025年度採択（育成型）
