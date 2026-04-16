@@ -33,7 +33,7 @@
 
 2026年度採択（育成型）
 
-* [JoGo-Next：国際標準に向けたヒトハプロタイプデータベース構築とAI活用](https://biosciencedbc.jp/funding/project/202601.html) 長﨑 正朗
+* [JoGo-Next：国際標準に向けたヒトハプロタイプデータベース構築とAI活用](https://biosciencedbc.jp/funding/project/202601.html) 長﨑 正朗 - https://jogo.csml.org/
 * [AI駆動型RNA創薬を支援するマルチモーダルデータベースの構築](https://biosciencedbc.jp/funding/project/202602.html) 浜田 道昭
 * [MDデータの共有と再利用を支えるデータ・モデル基盤の構築](https://biosciencedbc.jp/funding/project/202603.html) 松永 康佑
 
