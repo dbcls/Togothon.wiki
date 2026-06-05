@@ -41,3 +41,4 @@
 * 石井敦浩（PtBio COO）
 * 池田秀也 (DBCLS 特任研究員)
 * 末竹裕貴 (Sator)
+* 千葉啓和 (DBCLS 特任助教)
