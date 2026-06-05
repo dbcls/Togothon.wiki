@@ -40,4 +40,4 @@
 * 谷合正光（PtBio 事業推進部ディレクター）
 * 石井敦浩（PtBio COO）
 * 池田秀也 (DBCLS 特任研究員)
-* 末竹裕貴 (Sator, Inc.)
+* 末竹裕貴 (Sator)
