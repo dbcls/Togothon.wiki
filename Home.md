@@ -11,7 +11,6 @@
 
 場所未定のままの場合は、基本的に DBCLS 柏の葉キャンパス駅前での開催となります。
 
-* 2026-05-28〜29 [[Togothon164]] @ CRIK信濃町
 * 2026-06-18〜19 [[Togothon165]] @ CRIK信濃町
 * 2026-07-23〜24 Togothon166 @ CRIK信濃町を予定
 * 2026-08-20〜21 Togothon167 @ GLHを予定
@@ -97,6 +96,7 @@
 
 ### Togothon
 
+* 2026-05-28〜29 [[Togothon164]] @ CRIK信濃町
 * 2026-04-27〜28 [[Togothon163]] @ GLOBAL LIFESCIENCE HUB　カンファレンスルーム (日本橋室町)
 * 2026-03-23〜24 [[Togothon162]] @ DBCLS柏
 * 2026-02-26〜27 [[Togothon161]] @ [CRIK信濃町](https://crik.keio.ac.jp/)ラウンジ
