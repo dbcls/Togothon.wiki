@@ -8,3 +8,5 @@
   * CRIK信濃町内はマスク着用フリーですが、病院内移動の際はマスクが必要となりますので着用にご協力願います。
 * 開催連絡： [Togothon Slack](https://togothon.slack.com/)の `#announcements` チャンネルを参照ください
 * 主催: DBCLS
+
+hogehogehoge
