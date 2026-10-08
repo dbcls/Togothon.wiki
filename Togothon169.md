@@ -6,7 +6,7 @@
 * 開催場所：  [CRIK信濃町](https://crik.keio.ac.jp/)（慶應義塾大学病院 2号館9階）ラウンジ & オンライン (ハイブリッド開催）
   * CRIK信濃町は慶應義塾大学病院の9階にあります。病院正面玄関からお入りいただき、総合案内裏手の院内エレベータで9階にお越しください。病院1階フロアマップ（ [https://www.hosp.keio.ac.jp/about/shisetsu/pdf/map_1f.pdf](https://www.hosp.keio.ac.jp/about/shisetsu/pdf/map_1f.pdf) )
   * ~~CRIK信濃町内はマスク着用フリーですが、病院内移動の際はマスクが必要となりますので着用にご協力願います。~~
-  * 10月より慶應義塾大学病院内もマスクなしで出入りできるようになりました。（詳細は[こちら](https://www.hosp.keio.ac.jp/oshirase/26331/)）
+  * 10月より慶應義塾大学病院内もマスクなしで出入りできるようになりました。※感染症の流行期はマスク着用を求められる場合があります。（詳細は[こちら](https://www.hosp.keio.ac.jp/oshirase/26331/)）
 * 開催連絡： [Togothon Slack](https://togothon.slack.com/)の `#announcements` チャンネルを参照ください
 * 主催: DBCLS
 
