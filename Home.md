@@ -2,7 +2,7 @@
 
 <a href="https://dbcls.github.io/Togothon/"><img src="https://github.com/dbcls/Togothon/raw/main/assets/Togothon-logo.png" width=200 align="right" /></a>
 
-[ライフサイエンス統合データベースセンター](https://dbcls.rois.ac.jp/) (DBCLS) が2012年10月より毎月開催している技術交流開発会議で、もともと[SPARQLthon](https://wiki.lifesciencedb.jp/mw/SPARQLthon)として開催していたものを、2022年10月よりTogothonと改称し継続しています。
+[ライフサイエンス統合データベース部門](https://dbcls.rois.ac.jp/) (DBCLS) が2012年10月より毎月開催している技術交流開発会議で、もともと[SPARQLthon](https://wiki.lifesciencedb.jp/mw/SPARQLthon)として開催していたものを、2022年10月よりTogothonと改称し継続しています。
 参加者は、DBCLSで進めている知識グラフによるデータ統合やそのための技術開発に興味のある研究者、NBDCの[統合化推進プログラム](https://biosciencedbc.jp/funding/program/dicp/) （DICP)の関係者が多いですが、アカデミック・企業・デザイナーなどなど所属機関や立場を問わず、関心のある方は誰でもご参加頂ける会ですので、ぜひお気軽にお越しください。
 
 年１回開催の[国際版 BioHackathon](http://biohackathon.org/)や[国内版バイオハッカソン](http://wiki.lifesciencedb.jp/mw/%E5%9B%BD%E5%86%85%E7%89%88BH)では、様々な進捗がありますが未完成のプロジェクトが残りがちです。Togothonは月１回定期的に顔を合わせることでこれを補完し、立ちあげたプロジェクトをモチベーションをキープしながら着実に進展させて成果を出すプロトコルとして有効に機能してきていると思います。様々な分野からの参加者同士で交流が進むことにより、これから発展が期待される知識グラフの技術者・研究者層の拡大とコミュニティの醸成にも役立つことを目指しています。
@@ -12,9 +12,9 @@
 場所未定のままの場合は、基本的に DBCLS 柏の葉キャンパス駅前での開催となります。
 
 * 2026-09-24〜25 [[Togothon168]] @ 北里大学相模原キャンパス 未来工学部棟
-* 2026-10-15〜16 Togothon169 @ CRIK信濃町を予定
-* 2026-11-26〜27 Togothon170 @ 未定
-* 2026-12-21〜22 Togothon171 @ 未定
+* 2026-10-15〜16 [[Togothon169]] @ CRIK信濃町
+* 2026-11-26〜27 Togothon170 @ DBCLS柏
+* 2026-12-21〜22 Togothon171 @ CRIK信濃町
 
 ※ 次回以降の開催予定更新時には[GitHub Pages](https://dbcls.github.io/Togothon/)の[ソース](https://github.com/dbcls/Togothon/blob/main/src/markdown/schedule.md)も書き換えること（SEO対策）
 
