@@ -14,6 +14,7 @@
 * 2026-10-15〜16 [[Togothon169]] @ CRIK信濃町
 * 2026-11-26〜27 [[Togothon170]] @ DBCLS柏
 * 2026-12-21〜22 Togothon171 @ CRIK信濃町
+* 2027-01-25〜26 Togothon172 @ 仙台 ToMMo
 
 ※ 次回以降の開催予定更新時には[GitHub Pages](https://dbcls.github.io/Togothon/)の[ソース](https://github.com/dbcls/Togothon/blob/main/src/markdown/schedule.md)も書き換えること（SEO対策）
 
