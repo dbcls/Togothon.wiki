@@ -15,6 +15,10 @@
 * 2026-11-26〜27 [[Togothon170]] @ DBCLS柏
 * 2026-12-21〜22 Togothon171 @ CRIK信濃町
 * 2027-01-25〜26 Togothon172 @ 仙台 ToMMo
+* 2027-02-25〜26 Togothon173 @ GLOBAL LIFESCIENCE HUB　カンファレンスルーム (日本橋室町)
+* 2027-03-25〜26 Togothon174 @ CRIK信濃町 (予定)
+
+
 
 ※ 次回以降の開催予定更新時には[GitHub Pages](https://dbcls.github.io/Togothon/)の[ソース](https://github.com/dbcls/Togothon/blob/main/src/markdown/schedule.md)も書き換えること（SEO対策）
 
@@ -97,11 +101,12 @@
 
 ### Togothon
 
+* 2026-10-15〜16 [[Togothon169]] @ CRIK信濃町 ラウンジ
 * 2026-09-24〜25 [[Togothon168]] @ 北里大学相模原キャンパス 未来工学部棟
-* 2026-08-20〜21 [[Togothon167]] @ GLH
-* 2026-07-23〜24 [[Togothon166]] @ CRIK信濃町
-* 2026-06-18〜19 [[Togothon165]] @ CRIK信濃町
-* 2026-05-28〜29 [[Togothon164]] @ CRIK信濃町
+* 2026-08-20〜21 [[Togothon167]] @ GLOBAL LIFESCIENCE HUB　カンファレンスルーム (日本橋室町)
+* 2026-07-23〜24 [[Togothon166]] @ CRIK信濃町 ラウンジ
+* 2026-06-18〜19 [[Togothon165]] @ CRIK信濃町 ラウンジ
+* 2026-05-28〜29 [[Togothon164]] @ CRIK信濃町 ラウンジ
 * 2026-04-27〜28 [[Togothon163]] @ GLOBAL LIFESCIENCE HUB　カンファレンスルーム (日本橋室町)
 * 2026-03-23〜24 [[Togothon162]] @ DBCLS柏
 * 2026-02-26〜27 [[Togothon161]] @ [CRIK信濃町](https://crik.keio.ac.jp/)ラウンジ
