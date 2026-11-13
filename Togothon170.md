@@ -3,7 +3,7 @@
 ## 開催概要
 
 * 開催期間： 2026年11月26日（木）〜27日（金）10:00〜18:00
-* 開催場所： DBCLS柏 & オンライン (ハイブリッド開催）
+* 開催場所： [DBCLS柏](https://dbcls.rois.ac.jp/access.html) & オンライン (ハイブリッド開催）
 * 開催連絡： [Togothon Slack](https://togothon.slack.com/)の `#announcements` チャンネルを参照ください
 * 主催: DBCLS
 
