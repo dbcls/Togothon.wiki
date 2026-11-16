@@ -17,7 +17,7 @@
 
 * Togothon170[スライド]にテンプレートを用意しましたので適宜追加ください
 * [Togothon Zoom](https://us02web.zoom.us/j/84308075034?pwd=b0RhSEtBVE1vU1hzazBuZXZkRnhVUT09) 2023-03-22 更新、無期限
-* [--Slackの招待リンク--](https://join.slack.com/t/togothon/shared_invite/zt-1pkd0g1zr-YBPuArf8pLwNLhRvvcBl0A) 2023-03-22更新、無期限
+* --[Slackの招待リンク]--(https://join.slack.com/t/togothon/shared_invite/zt-1pkd0g1zr-YBPuArf8pLwNLhRvvcBl0A) 2023-03-22更新、無期限
   * 現在SlackをターゲットとしたBot対策のため、一時的に無効化しています。しばらくは既存メンバーに直接inviteを依頼してください。
 
 招待リンクの有効期限が切れている等なにか不具合がありましたらお手数ですが [Togothon Slack](https://togothon.slack.com/) や togothon@biohackathon.org にご連絡ください。
