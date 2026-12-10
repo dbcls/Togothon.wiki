@@ -2,8 +2,9 @@
 
 ## 開催概要
 
-* 開催期間： 2027年1月25日（月）11:00～1月26日（火）18:00
-* 開催場所： [東北メディカル・メガバンク機構(ToMMo)](https://www.megabank.tohoku.ac.jp/access/access01) 3F大会議室 & オンライン (ハイブリッド開催）
+* 開催期間： 2027年1月25日（月）10:00～1月26日（火）18:00
+* 開催場所： 東北メディカル・メガバンク機構(ToMMo) 3F大会議室 & オンライン (ハイブリッド開催）
+  * [宮城県仙台市青葉区星陵町2-1 東北大学星陵キャンパス内 東北メディカル・メガバンク棟 (B09)](https://www.megabank.tohoku.ac.jp/access/access01)　　　　　　　
 * 開催連絡： [Togothon Slack](https://togothon.slack.com/)の `#announcements` チャンネルを参照ください
 * 主催: DBCLS
 * 共催（予定）: 東北大学東北メディカル・メガバンク機構
